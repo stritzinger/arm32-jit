@@ -6,9 +6,8 @@ Try it yourself by following this guide!
 
 #### **Things to keep in mind**
 
-- Based on OTP 27 and following maintainance versions
-  - Planned to be available on the latest OTP 
-- Only partially tested with OTP Suites
+- Based on OTP 29 and following maintainance versions
+- Partially tested with OTP Suites
 - Arm32 JIT emitters are not fully optimized
 - Runs on real 32-bit arm processors (like the [GRiSP2](https://www.grisp.org/hardware))
 
